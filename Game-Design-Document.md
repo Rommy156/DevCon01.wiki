@@ -31,7 +31,7 @@ How the use of sound, light, and an intelligent AI system is used make a simple,
 # 5. References
 * Mixamo 3d character and animation library
 * YouTube tutorial [iIHeartGameDev]
-* Unity Asset Store
+* Unity Asset Store: RPG Poly Pack https://assetstore.unity.com/packages/3d/environments/landscapes/rpg-poly-pack-lite-148410
 
 # 6. Team
 * Allen Adepoju: Producer, Designer, Programmer
