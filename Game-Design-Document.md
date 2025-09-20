@@ -35,5 +35,5 @@ How the use of sound, light, and an intelligent AI system is used make a simple,
 
 # 6. Team
 * Allen Adepoju: Producer, Designer, Programmer
-* Chouhan, Karndeep
 * Haig, Trinity
+* Chouhan, Karndeep
