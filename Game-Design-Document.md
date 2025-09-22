@@ -59,8 +59,10 @@ How the use of sound, light, and an intelligent AI system is used make a simple,
 * Mixamo 3d character and animation library
 * YouTube tutorial [iIHeartGameDev]
 * Unity Asset Store: RPG Poly Pack https://assetstore.unity.com/packages/3d/environments/landscapes/rpg-poly-pack-lite-148410
+* Bensound: Crime Scene by FoePound - License code: 2CE2FHTCJAKTEYJC, Evolution by Benjamin Tissot - License code: QX5RDLDFMZSXWKFV
+* Pixabay: RUNNING ON GRASS Sound Effect by freesound_communnity
 
 # 8. **Team**
 * Allen Adepoju: Producer, Designer, Programmer
-* Haig, Trinity
+* Haig, Trinity: Sound designer
 * Chouhan, Karndeep
