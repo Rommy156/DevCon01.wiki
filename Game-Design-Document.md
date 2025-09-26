@@ -60,7 +60,7 @@ How the use of sound, light, and an intelligent AI system is used make a simple,
 * YouTube tutorial [iIHeartGameDev]
 * Unity Asset Store: RPG Poly Pack https://assetstore.unity.com/packages/3d/environments/landscapes/rpg-poly-pack-lite-148410
 * Bensound: Crime Scene by FoePound - License code: 2CE2FHTCJAKTEYJC, Evolution by Benjamin Tissot - License code: QX5RDLDFMZSXWKFV
-* Pixabay: RUNNING ON GRASS Sound Effect, Walking on grass (slowly) by freesound_communnity, Taiko drum by SoundReality
+* Pixabay: RUNNING ON GRASS, Walking on grass (slowly) Sound effects by freesound_communnity, Taiko drum by SoundReality
 
 # 8. **Team**
 * Allen Adepoju: Producer, Designer, Programmer
